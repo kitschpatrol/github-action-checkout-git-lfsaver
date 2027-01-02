@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.3] - 2027-01-01
+
+### Documentation
+
+- Add a changelog covering previous releases.
+
+### Maintenance
+
+- Run `chagent` through `bumpp` to generate changelog updates and include them in release commits.
+- Refresh development tooling to `@kitschpatrol/chagent` ^0.11.0, `@kitschpatrol/shared-config` ^8.16.0, and pnpm 12.31.0.
+- Switch `lint` and `fix` to comma-separated `--skip` lists and use the shared CSpell defaults for changelog exclusions.
+- Move the ESLint 10 peer exception for `eslint-plugin-jsx-a11y` to a scoped pnpm override and remove obsolete build and release-age exceptions.
+- Update pinned actions for CI, repository metadata, dependency updates, and GitHub releases.
+- Use `git merge-base --is-ancestor` to verify that release tags point to commits on the default branch.
+- Extend the MIT license copyright notice through 2027.
+
 ## [1.0.2] - 2026-11-01
 
 ### Documentation
@@ -51,3 +69,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.0]: https://github.com/kitschpatrol/github-action-checkout-git-lfsaver/releases/tag/v1.0.0
 [1.0.1]: https://github.com/kitschpatrol/github-action-checkout-git-lfsaver/compare/v1.0.0...v1.0.1
 [1.0.2]: https://github.com/kitschpatrol/github-action-checkout-git-lfsaver/compare/v1.0.1...v1.0.2
+[1.0.3]: https://github.com/kitschpatrol/github-action-checkout-git-lfsaver/compare/v1.0.2...v1.0.3
